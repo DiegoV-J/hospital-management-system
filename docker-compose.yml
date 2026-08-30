@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  omd-sync-engine:
+    build: .
+    container_name: omd-sync-engine
+    env_file:
+      - .env
+    restart: always
+    network_mode: "host" # Para poder acceder al localhost donde está SQL y OMD localmente

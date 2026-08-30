@@ -1,0 +1,32 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Archivos de entorno y secretos
+.env
+*.pem
+*.key
+
+# Bases de datos locales
+*.sqlite
+*.db
+
+# Directorios de datos (si no quieres versionar los CSV)
+data/*.csv
+
+# Artefactos del sistema
+.DS_Store
+Thumbs.db
+.env
+*.sqlite
+*.db
+.env
+*.sqlite
+*.db
