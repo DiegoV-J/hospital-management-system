@@ -1,13 +1,13 @@
-# OpenMetadata Synchronization Engine & Governance Architecture
+# Motor Dockerizado de Gobernanza de Datos (SQL Server ↔ OpenMetadata)
 
-This repository contains a Bidirectional Synchronization Engine developed in Python (utilizing SQLAlchemy), architected specifically to integrate a relational governance database (SQL Server) with the OpenMetadata (OMD) platform.
+> **Dockerized Data Governance & Bidirectional Synchronization Engine (`SQL Server ↔ OpenMetadata`)** — desarrollado en Python (`SQLAlchemy`) y SQL Server (`gobernanza_v2` / `gob.*`), con diccionario de datos, perfilado, clasificación de privacidad y trazabilidad de linaje. *(Mantiene el slug histórico `hospital-management-system` por el esquema relacional base en `database/hospital_schema.sql` para preservar enlaces publicados).*
 
 ---
 
-## Project Structure
-* **`src/`**: Contains the core source code and service layers for the synchronization engine.
-* **`database/`**: Includes DDL and DML scripts required for the provisioning and configuration of the SQL Server database environment.
-* **`data/`**: Designated directory for staging files and synthetic test data sets.
+## Project Structure (EN)
+* **`src/`**: Core source code and service layers (`extract_data_service.py`, `load_data_service.py`, `ometa_client.py`, `database.py`, `main.py`) for bidirectional `PULL` / `PUSH` synchronization.
+* **`database/`**: T-SQL DDL/DML provisioning scripts including `omd_governance.sql` (`gob.dominios`, `gob.responsables`, `gob.tablas_gobernadas`, `gob.log_sincronizacion`, `gob_entity`, `gob_attribute`) and `hospital_schema.sql`.
+* **`data/`**: Staging directory and synthetic test datasets.
 
 ---
 
